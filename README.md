@@ -34,6 +34,7 @@ In addition to professional projects, I enjoy creating applications for amusemen
 ## ✍️ Writing
 
 * [How to write API tests in .NET][how-to-write-api-tests-in-net], a blog post on Intility's engineering site.
+* [A Chief of Staff, a Swarm of Agents and me][a-chief-of-staff], a blog post about how I work with agents and different LLMs.
 
 ## 📨 Social
 
@@ -50,3 +51,4 @@ In addition to professional projects, I enjoy creating applications for amusemen
 [intility]: https://github.com/intility
 [intility-templates]: https://github.com/Intility/templates
 [intility-logging]: https://github.com/intility/Intility.Logging
+[a-chief-of-staff]: https://engineering.intility.com/article/a-chief-of-staff-a-swarm-of-agents-and-me
